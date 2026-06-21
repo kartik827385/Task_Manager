@@ -1,0 +1,25 @@
+{
+  "name": "task-manager/app",
+  "description": "A Task Manager Application - Organize Your Life",
+  "type": "project",
+  "require": {
+    "php": "^7.4 || ^8.0"
+  },
+  "require-dev": {},
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    },
+    "files": [
+      "src/helpers.php"
+    ]
+  },
+  "config": {
+    "optimize-autoloader": true
+  },
+  "scripts": {
+    "start": "php -S localhost:8000 -t public",
+    "dev": "php -S localhost:8000 -t public",
+    "setup": "php public/setup.php"
+  }
+}
